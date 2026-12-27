@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" style="@style/Col" android:paddingHorizontal="24dp" android:paddingTop="8dp">
+<com.google.android.material.textfield.TextInputLayout style="@style/Field" android:hint="Phone number" >
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etTestPhone" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="phone" />
+</com.google.android.material.textfield.TextInputLayout>
+<com.google.android.material.textfield.TextInputLayout style="@style/Field" android:hint="Message" >
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etTestMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textMultiLine" android:text="Test SMS from OmniGateway"/>
+</com.google.android.material.textfield.TextInputLayout>
+<RadioGroup style="@style/Col" android:layout_marginTop="8dp">
+<RadioButton style="@style/Radio" android:id="@+id/rbTestAuto" android:text="SIM from Settings" android:checked="true" />
+<RadioButton style="@style/Radio" android:id="@+id/rbTestSim1" android:text="SIM 1" />
+<RadioButton style="@style/Radio" android:id="@+id/rbTestSim2" android:text="SIM 2" />
+</RadioGroup>
+</LinearLayout>

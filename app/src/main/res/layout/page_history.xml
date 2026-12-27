@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/pageHistory" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToPadding="false" android:paddingBottom="24dp">
+<LinearLayout style="@style/Col" android:padding="20dp">
+<TextView style="@style/Title" android:text="History" />
+<com.google.android.material.chip.ChipGroup android:id="@+id/chipFilters" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" app:singleSelection="true" app:selectionRequired="true">
+<com.google.android.material.chip.Chip style="@style/Widget.Material3.Chip.Filter" android:id="@+id/btnFilterAll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="All" android:checked="true"/>
+<com.google.android.material.chip.Chip style="@style/Widget.Material3.Chip.Filter" android:id="@+id/btnFilterSent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sent" />
+<com.google.android.material.chip.Chip style="@style/Widget.Material3.Chip.Filter" android:id="@+id/btnFilterFailed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Failed" />
+</com.google.android.material.chip.ChipGroup>
+<TextView style="@style/Hint" android:id="@+id/tvEmptyLogs" android:text="No SMS yet. Every SMS you send will show here." android:gravity="center" android:paddingVertical="48dp"/>
+<LinearLayout style="@style/Col" android:id="@+id/layoutLogItems" android:layout_marginTop="8dp" />
+<com.google.android.material.button.MaterialButton style="@style/Secondary" android:id="@+id/btnClearLogs" android:text="Clear history" android:textColor="@color/danger" app:strokeColor="@color/line" android:layout_marginTop="16dp"/>
+</LinearLayout>
+</ScrollView>

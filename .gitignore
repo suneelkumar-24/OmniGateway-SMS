@@ -1,0 +1,38 @@
+# Signing & Secrets (NEVER commit these)
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+.env
+.env.*
+local.properties
+
+# Build outputs
+build/
+app/build/
+.gradle/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.cxx/
+captures/
+.externalNativeBuild/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Private owner notes
+REQUIREMENTS.md
+
+# Made by the example servers on first run
+examples/php/sms-gateway-config.php
+examples/php/*.sqlite*
+examples/node/.sms-gateway-token

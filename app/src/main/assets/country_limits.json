@@ -1,0 +1,5 @@
+{
+  "_note": "Suggested starting limits only, not legal advice. Numbers are the most SMS in 15 minutes, 1 hour and 24 hours. Add your country with its 2-letter code and link the official rule in your pull request.",
+  "default": { "per_15_minutes": 30, "per_hour": 100, "per_day": 400 },
+  "PK": { "per_15_minutes": 130, "per_hour": 220, "per_day": 700 }
+}

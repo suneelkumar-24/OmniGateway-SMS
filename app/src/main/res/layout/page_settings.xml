@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/pageSettings" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToPadding="false" android:paddingBottom="24dp">
+<LinearLayout style="@style/Col" android:padding="20dp">
+<TextView style="@style/Title" android:text="Settings" />
+<com.google.android.material.card.MaterialCardView style="@style/Card" >
+<LinearLayout style="@style/Col" android:padding="16dp">
+<TextView style="@style/Heading" android:text="Phone numbers" />
+<com.google.android.material.textfield.TextInputLayout style="@style/Dropdown" android:hint="Country">
+<com.google.android.material.textfield.MaterialAutoCompleteTextView android:id="@+id/ddCountry" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="none" />
+</com.google.android.material.textfield.TextInputLayout>
+<TextView style="@style/Hint" android:id="@+id/tvCountryExample" android:text="" android:layout_marginTop="8dp"/>
+</LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+<com.google.android.material.card.MaterialCardView style="@style/Card" >
+<LinearLayout style="@style/Col" android:padding="16dp">
+<TextView style="@style/Heading" android:text="SMS limits" android:id="@+id/tvLimitsTitle" />
+<TextView style="@style/Hint" android:text="Every country has its own rules. Choosing a country fills in starting numbers. Check your telecom authority\'s rules and your SIM plan, then change them if needed." android:layout_marginTop="4dp"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+<com.google.android.material.textfield.TextInputLayout style="@style/Field" android:hint="Minutes" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="8dp">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etWindow1Mins" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" />
+</com.google.android.material.textfield.TextInputLayout>
+<com.google.android.material.textfield.TextInputLayout style="@style/Field" android:hint="Most SMS" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="8dp">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etWindow1Limit" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" />
+</com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+<com.google.android.material.textfield.TextInputLayout style="@style/Field" android:hint="Hours" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="8dp">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etWindow2Hours" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" />
+</com.google.android.material.textfield.TextInputLayout>
+<com.google.android.material.textfield.TextInputLayout style="@style/Field" android:hint="Most SMS" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="8dp">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etWindow2Limit" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" />
+</com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+<com.google.android.material.textfield.TextInputLayout style="@style/Field" android:hint="Hours" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="8dp">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etWindow3Hours" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" />
+</com.google.android.material.textfield.TextInputLayout>
+<com.google.android.material.textfield.TextInputLayout style="@style/Field" android:hint="Most SMS" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="8dp">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etWindow3Limit" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" />
+</com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+<com.google.android.material.textfield.TextInputLayout style="@style/Field" android:hint="Gap (seconds)" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="8dp">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etDelaySeconds" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" />
+</com.google.android.material.textfield.TextInputLayout>
+<com.google.android.material.textfield.TextInputLayout style="@style/Field" android:hint="Pause (minutes)" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="8dp">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etCooldown" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" />
+</com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>
+<com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/cbJitter" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp" android:layout_marginTop="8dp" android:text="Vary the gap a little" android:textColor="@color/ink" />
+</LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+<com.google.android.material.card.MaterialCardView style="@style/Card" >
+<LinearLayout style="@style/Col" android:padding="16dp">
+<TextView style="@style/Heading" android:text="SIM to use" />
+<RadioGroup style="@style/Col" android:id="@+id/rgSimMode" android:layout_marginTop="4dp">
+<RadioButton style="@style/Radio" android:id="@+id/rbRoundRobin" android:text="Both SIMs, shared equally" />
+<RadioButton style="@style/Radio" android:id="@+id/rbSim1" android:text="SIM 1" />
+<RadioButton style="@style/Radio" android:id="@+id/rbSim2" android:text="SIM 2" />
+<RadioButton style="@style/Radio" android:id="@+id/rbSimDefault" android:text="Phone\'s default SIM" />
+</RadioGroup>
+</LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+<com.google.android.material.button.MaterialButton style="@style/Primary" android:id="@+id/btnSaveLimits" android:text="Save settings" android:layout_marginTop="16dp"/>
+<TextView style="@style/Hint" android:id="@+id/tvVersion" android:text="" android:gravity="center" android:layout_marginTop="16dp"/>
+</LinearLayout>
+</ScrollView>

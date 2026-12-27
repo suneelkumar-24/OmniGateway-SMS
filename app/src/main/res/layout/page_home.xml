@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/pageHome" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToPadding="false" android:paddingBottom="24dp">
+<LinearLayout style="@style/Col" android:padding="20dp">
+<TextView style="@style/Title" android:text="OmniGateway SMS" />
+<com.google.android.material.card.MaterialCardView style="@style/Card" app:cardBackgroundColor="@color/hero" app:cardCornerRadius="20dp" app:strokeWidth="0dp">
+<LinearLayout style="@style/Col" android:padding="20dp">
+<TextView style="@style/Hint" android:text="Gateway" android:textColor="@color/hero_muted"/>
+<TextView style="@style/Title" android:id="@+id/tvStatus" android:text="Stopped" android:textSize="32sp" android:textColor="@color/on_hero" android:accessibilityLiveRegion="polite"/>
+<TextView style="@style/Body" android:id="@+id/tvStatusDetail" android:text="" android:textColor="@color/hero_muted" android:layout_marginTop="2dp"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="16dp" android:layout_marginBottom="12dp">
+<TextView android:id="@+id/tvSim1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="8dp" android:background="@drawable/bg_sim" android:paddingHorizontal="12dp" android:paddingVertical="7dp" android:maxLines="1" android:textColor="@color/on_sim" android:textSize="14sp" android:textStyle="bold" />
+<TextView android:id="@+id/tvSim2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="8dp" android:background="@drawable/bg_sim" android:paddingHorizontal="12dp" android:paddingVertical="7dp" android:maxLines="1" android:textColor="@color/on_sim" android:textSize="14sp" android:textStyle="bold" />
+</LinearLayout>
+<com.google.android.material.button.MaterialButton style="@style/Primary" android:id="@+id/btnToggleService" android:text="Start gateway" app:backgroundTint="@color/on_hero" android:textColor="#0B3B2E"/>
+</LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+<com.google.android.material.card.MaterialCardView style="@style/Card" android:id="@+id/cardSetup">
+<LinearLayout style="@style/Col" android:padding="16dp">
+<TextView style="@style/Heading" android:text="Set up your gateway" />
+<TextView style="@style/Hint" android:text="Scan the QR code from your website, or send from an Excel file without internet." android:layout_marginTop="4dp"/>
+<com.google.android.material.button.MaterialButton style="@style/Primary" android:id="@+id/btnGoConnect" android:text="Scan QR to set up" app:icon="@drawable/ic_qr" app:iconGravity="textStart" />
+<com.google.android.material.button.MaterialButton style="@style/Secondary" android:id="@+id/btnGoBulk" android:text="Send from Excel" />
+</LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+<com.google.android.material.card.MaterialCardView style="@style/Card" android:id="@+id/cardBattery" app:cardBackgroundColor="@color/warn_bg">
+<LinearLayout style="@style/Col" android:padding="16dp">
+<TextView style="@style/Heading" android:text="Keep running in the background" />
+<TextView style="@style/Hint" android:text="Battery saver can stop SMS when the app is closed." android:layout_marginTop="4dp"/>
+<com.google.android.material.button.MaterialButton style="@style/Primary" android:id="@+id/btnBatteryOpt" android:text="Allow background use" />
+</LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+<com.google.android.material.card.MaterialCardView style="@style/Card" >
+<LinearLayout style="@style/Col" android:padding="16dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:baselineAligned="false">
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+<TextView style="@style/Heading" android:id="@+id/tvSentCount" android:text="0" android:maxLines="1" android:ellipsize="end" android:textSize="22sp" android:minHeight="30dp" android:gravity="center_vertical" android:textColor="@color/primary" />
+<TextView style="@style/Hint" android:text="Sent" />
+</LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+<TextView style="@style/Heading" android:id="@+id/tvFailedCount" android:text="0" android:maxLines="1" android:ellipsize="end" android:textSize="22sp" android:minHeight="30dp" android:gravity="center_vertical" android:textColor="@color/danger" />
+<TextView style="@style/Hint" android:text="Failed" />
+</LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:orientation="vertical">
+<TextView style="@style/Heading" android:id="@+id/tvLastPhone" android:text="0" android:maxLines="1" android:ellipsize="end" android:textSize="16sp" android:minHeight="30dp" android:gravity="center_vertical" android:textColor="@color/ink" />
+<TextView style="@style/Hint" android:text="Last number" />
+</LinearLayout>
+</LinearLayout>
+<TextView style="@style/Hint" android:text="Counted since the app started" android:layout_marginTop="8dp"/>
+</LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+<com.google.android.material.card.MaterialCardView style="@style/Card" >
+<LinearLayout style="@style/Col" android:padding="16dp">
+<TextView style="@style/Heading" android:text="SMS limits used" />
+<TextView style="@style/Hint" android:id="@+id/tvMeter1" android:layout_marginTop="12dp" />
+<com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/meter1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" app:trackThickness="6dp" app:trackCornerRadius="3dp" app:trackColor="@color/tint" />
+<TextView style="@style/Hint" android:id="@+id/tvMeter2" android:layout_marginTop="12dp" />
+<com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/meter2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" app:trackThickness="6dp" app:trackCornerRadius="3dp" app:trackColor="@color/tint" />
+<TextView style="@style/Hint" android:id="@+id/tvMeter3" android:layout_marginTop="12dp" />
+<com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/meter3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" app:trackThickness="6dp" app:trackCornerRadius="3dp" app:trackColor="@color/tint" />
+</LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+</LinearLayout>
+</ScrollView>
