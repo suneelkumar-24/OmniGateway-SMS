@@ -30,7 +30,7 @@ Free, open source, and not tied to any company or server. It works with any back
 
 Install the app, scan one QR code, and it works. There is no URL or token to type.
 
-**1. Install the app** on the phone that has the SIM, open it, and allow SMS and Phone. Build the APK (see below), or download it from the Releases page if there is one.
+**1. Install the app** on the phone that has the SIM, open it, and allow SMS and Phone. Download the APK from [Releases](https://github.com/suneelkumar-24/OmniGateway-SMS/releases). It is a test version for now, so please tell us how it works on your phone. You can also build it yourself (see below).
 
 **2. Put a server online.** Choose one:
 
